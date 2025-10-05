@@ -1,0 +1,132 @@
+// .recap-card {
+//   border: 1px solid #ddd;
+//   padding: 1rem;
+//   border-radius: 8px;
+//   background: #fafafa;
+//   max-width: 600px;
+// }
+// .recap-card h2 {
+//   margin-top: 0;
+// }
+// .recap-card p {
+//   margin: 0.3rem 0;
+// }
+// .recap-card .photo {
+//   margin-top: 1rem;
+// }
+
+
+/* ====== General layout ====== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  padding: 2rem;
+  color: #333;
+}
+
+/* ====== Form container ====== */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+form div {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+input, select, textarea {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+/* ====== Buttons ====== */
+button {
+  background: #0077cc;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #005fa3;
+}
+
+/* ====== Error messages ====== */
+.error {
+  color: #d93025;
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+input.ng-invalid.ng-touched,
+select.ng-invalid.ng-touched,
+textarea.ng-invalid.ng-touched {
+  border-color: #d93025;
+  background: #fff5f5;
+}
+
+/* ====== Recap card ====== */
+.recap-card {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.recap-card h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  color: #0077cc;
+}
+
+.recap-card p {
+  margin: 0.6rem 0;
+  font-size: 1rem;
+}
+
+.recap-card strong {
+  color: #444;
+}
+
+.recap-card .photo {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.recap-card img {
+  margin-top: 0.5rem;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}

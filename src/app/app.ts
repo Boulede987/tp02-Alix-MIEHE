@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { FormDelcarationPollution } from './form-delcaration-pollution/form-delcaration-pollution';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, FormDelcarationPollution],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
